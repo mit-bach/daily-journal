@@ -1,7 +1,7 @@
 {
-  "id": "daily-journal",
+  "id": "journal-hotkeys",
   "name": "Daily Journal",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "minAppVersion": "1.7.2",
   "description": "A hotkey per journal type (daily, blog, your own) opens its entry from any vault, made from a Markdown template your agent keeps.",
   "author": "Dominik Bach",
